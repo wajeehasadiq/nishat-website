@@ -1,0 +1,170 @@
+
+.footer-container {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f8f8;
+  color: #333;
+  width: 100%;
+  overflow: hidden;
+
+
+}
+
+
+.footer-top {
+  display: flex;
+  padding: 15px;
+  justify-content: space-between;
+margin-inline: 26px;
+
+  background-color: white;
+  flex-wrap: wrap;
+
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  transition: transform 0.3s ease;
+}
+
+.info-item .icon {
+  font-size: 25px;
+  color: #444;
+  font-size: 20px;
+}
+.info-item .icon:hover {
+  transform: translateY(-5px);
+}
+.info-item h4
+{
+    font-size: 15px;
+}
+.info-item p{
+    font-size: 10px;
+}
+
+
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 3%;
+  
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.footer-section h4 {
+  font-weight: 400;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.footer-section p {
+  margin-bottom: 10px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: color 0.3s;
+}
+
+.footer-section p:hover {
+  color: rgb(114, 113, 113);
+}
+
+.newsletter-input {
+  display: flex;
+  margin-top: 10px;
+}
+
+.newsletter-input input {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-right: none;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.newsletter-input input:focus {
+  border-color:rgb(99, 98, 98);
+}
+
+.newsletter-input button {
+  padding: 8px 16px;
+  background-color: #333;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.newsletter-input button:hover {
+  background-color: rgb(71, 70, 70);
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+  gap: 15px;
+
+  margin-top: 15px; 
+ 
+}
+
+.social-icon {
+  font-size: 20px;
+ 
+  cursor: pointer;
+  /* transition: color 0.3s, transform 0.3s;  */
+  color: rgb(61, 61, 246);
+}
+.social-icon2
+{
+  font-size: 20px;
+  
+  cursor: pointer;
+  /* transition: color 0.3s, transform 0.3s;  */
+  color: rgb(246, 72, 72);  
+  font-size: 22px; 
+}
+.social-icon3
+{
+  font-size: 20px;
+ 
+  cursor: pointer;
+  /* transition: color 0.3s, transform 0.3s;  */
+  color: red;  
+  font-size: 22px; 
+}
+
+
+
+/* Footer Bottom */
+.footer-bottom {
+  border-top: 1px solid #ddd;
+  padding: 10px 5%;
+  margin-left: 55px;
+  margin-right: 55px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-bottom img {
+  height: 30px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .footer-main { flex-direction: column; }
+  .footer-top { flex-direction: column; align-items: flex-start; gap: 20px; }
+  .footer-bottom { flex-direction: column; gap: 10px; text-align: center;
+}
+}

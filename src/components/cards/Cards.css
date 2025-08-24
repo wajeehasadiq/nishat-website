@@ -1,0 +1,112 @@
+.c-heading{
+    text-align: center;
+    font-size: 32px;
+}
+
+.images2{
+    display: flex;
+    text-align: center;
+    gap: 18px;
+    padding-left: 18px;
+
+    
+}
+.images3{
+    display: flex;
+    text-align: center;
+    gap: 18px;
+    transform: translateY(-6px);
+
+    
+}
+
+.images2 img{
+    width: 106%;
+}
+.images3 img{
+    width: 105.5%;
+}
+
+.main-images p{
+    padding-top: 8px;
+}
+
+.main-images{
+    display: flex;
+    text-align: center;
+    gap: 22px;
+  
+}
+
+/* .card4img{
+    transform: translateY(-320px);
+} */
+
+.card4img img{
+width: 106%;
+}
+.imgdiv1 img{
+    width: 106%;
+}
+/* Hover Effect */
+/* .main-images img,
+.images2 img,
+.images3 img,
+.card4img img,
+.imgdiv1 img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.main-images img:hover,
+.images2 img:hover,
+.images3 img:hover,
+.card4img img:hover,
+.imgdiv1 img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+ */
+
+
+
+
+@media screen and (max-width: 500px) {
+
+ 
+  .main-images {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+
+
+  .images2,
+  .images3 {
+
+    gap: 15px;
+    padding-left: 0;
+  }
+
+  .images2 img,
+  .images3 img,
+  .card4img img,
+  .imgdiv1 img {
+    width: 100%;
+  }
+
+
+  .card4img {
+    transform: translateY(0);
+  }
+
+
+  .c-heading {
+    font-size: 24px;
+  }
+
+
+  .main-images p {
+    font-size: 14px;
+  }
+}

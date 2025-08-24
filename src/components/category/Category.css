@@ -1,0 +1,28 @@
+.CATEGORY-IMG {
+    display: flex;
+    align-items: center;
+    gap: 3px;               /* Add spacing between images */
+    text-align: center;
+    margin-top: 20px;
+    flex-wrap: wrap;   
+    
+     transform: translateY(-340px);
+}
+
+.CATEGORY-IMG img {
+    width: 311px;    
+    height: auto;
+ 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+
+
+
+.CATEGORY-IMG p {
+    margin-top: 8px;
+    font-size: 16px;
+    font-weight: 400;
+
+}
